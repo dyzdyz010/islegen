@@ -1,0 +1,15 @@
+[package]
+name = "islegen"
+description = "Procedural island generation with egui visualization"
+repository = "https://github.com/phazyy/islegen"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+delaunator = "1.0.2"
+eframe = "0.33.3"
+egui = "0.33.3"
+image = "0.25.9"
+kdtree = "0.8.0"
+noise = "0.9.0"
+rand = "0.10.0"
