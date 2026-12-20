@@ -23,4 +23,4 @@ Use the left panel to switch between 5 visualization modes and adjust parameters
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE)
